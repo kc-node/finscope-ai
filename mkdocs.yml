@@ -1,0 +1,41 @@
+
+site_name: FinScope AI
+site_description: Financial clarity, made approachable.
+
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: deep purple
+    accent: deep purple
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Product:
+      - Vision: product/vision.md
+      - MVP Scope: product/mvp-scope.md
+  - User Experience:
+      - Personas: ux/personas.md
+      - User Stories: ux/user-stories.md
+      - User Journeys: ux/user-journeys.md
+  - Requirements:
+      - Functional: requirements/functional.md
+      - Non-Functional: requirements/non-functional.md
+  - Architecture:
+      - Overview: architecture/overview.md
+      - Decisions: architecture/decisions.md
+  - Development:
+      - Getting Started: development/getting-started.md
